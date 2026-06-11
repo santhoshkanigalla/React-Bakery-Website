@@ -1,0 +1,29 @@
+.testimonials{
+  background:#fafafa;
+}
+
+.testimonials h2{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:60px;
+}
+
+.testimonial-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(3,1fr);
+
+  gap:30px;
+}
+
+.testimonial-card{
+  background:white;
+
+  padding:35px;
+
+  border-radius:12px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.08);
+}

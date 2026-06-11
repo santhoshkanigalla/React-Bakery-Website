@@ -1,0 +1,40 @@
+.about{
+  display:flex;
+  gap:60px;
+  align-items:center;
+}
+
+.about-content{
+  flex:1;
+}
+
+.about-content h2{
+  font-size:48px;
+  margin-bottom:25px;
+}
+
+.about-content p{
+  line-height:1.8;
+  font-size:18px;
+}
+
+.about-content button{
+  margin-top:25px;
+
+  padding:15px 35px;
+
+  border:none;
+
+  background:#c59d5f;
+  color:white;
+
+  cursor:pointer;
+}
+
+.about-image{
+  flex:1;
+}
+
+.about-image img{
+  border-radius:12px;
+}
